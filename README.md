@@ -159,9 +159,9 @@ LLaMA-based generation and refinement of functional, boundary and negative test 
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=sahanaa0420&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=sahanaa0420&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
-    <img alt="GitHub profile trophies for sahanaa0420" src="https://github-profile-trophy.vercel.app/?username=sahanaa0420&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-trophy-jagratadeb.vercel.app/?username=sahanaa0420&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-trophy-jagratadeb.vercel.app/?username=sahanaa0420&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
+    <img alt="GitHub profile trophies for sahanaa0420" src="https://github-trophy-jagratadeb.vercel.app/?username=sahanaa0420&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
   </picture>
 </p>
 
