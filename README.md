@@ -157,6 +157,13 @@ LLaMA-based generation and refinement of functional, boundary and negative test 
     <img alt="GitHub contribution streak for sahanaa0420: total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=sahanaa0420&hide_border=true&border_radius=14&background=F6F8FA&stroke=D8DEE4&ring=0F766E&fire=B45309&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0F766E&sideLabels=57606A&dates=6E7781" width="70%">
   </picture>
 </p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=sahanaa0420&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=sahanaa0420&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
+    <img alt="GitHub profile trophies for sahanaa0420" src="https://github-profile-trophy.vercel.app/?username=sahanaa0420&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=6">
+  </picture>
+</p>
 
 <p align="center"><sub>
   <a href="https://www.linkedin.com/in/sahana-parasumanna-sridhar-3697a5256">LinkedIn</a> · <a href="mailto:sahanaparas@gmail.com">sahanaparas@gmail.com</a> · Chennai, India<br>
