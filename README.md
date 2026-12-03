@@ -34,8 +34,6 @@ Production LangGraph orchestration with semantic routing over MySQL, Elasticsear
 **Engineering Intern, C1X AdTech** · *Jul 2025 – Oct 2025*<br>
 OpenRTB auction pipeline on Kafka; adaptive bidding with epsilon-greedy and empirical Bayes.
 
-**B.E. Computer Science and Engineering, KLN College of Engineering** · *2022 – 2026*<br>
-CGPA 8.60/10. NPTEL Elite: Cloud Computing (IIT Kharagpur), Privacy and Security (IIIT Hyderabad).
 
 ## Stack
 
