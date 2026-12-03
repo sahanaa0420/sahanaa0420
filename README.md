@@ -4,7 +4,7 @@
   <img alt="Sahana Parasumanna Sridhar. Applied AI Engineer: agent systems, LLM evaluation and research engineering. Software Engineer at C1X AdTech, Chennai, India." src="assets/header-light.svg" width="100%">
 </picture>
 
-I build AI agents, then refuse to believe they work until the numbers say so. The projects below are what that trust issue turned into.
+I build AI agents, then refuse to believe they work until the numbers say so. 
 
 ## Selected work
 
