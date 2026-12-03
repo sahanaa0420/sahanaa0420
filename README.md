@@ -4,7 +4,7 @@
   <img alt="Sahana Parasumanna Sridhar. Applied AI Engineer: agent systems, LLM evaluation and research engineering. Software Engineer at C1X AdTech, Chennai, India." src="assets/header-light.svg" width="100%">
 </picture>
 
-I build agent systems and the evaluation that shows whether they work. At C1X AdTech that means real-time multilingual voice agents and a multi-tenant MCP tool service. In open source, it means tools that put agents and deploys through hypothesis tests and report negative results next to positive ones.
+I'm an applied AI engineer at C1X AdTech, where I build real-time voice agents and the tool infrastructure behind them. Most of my open-source work comes back to one question: how do you know an agent actually works? The projects below are my answers.
 
 ## Selected work
 
