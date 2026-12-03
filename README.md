@@ -4,7 +4,7 @@
   <img alt="Sahana Parasumanna Sridhar. Applied AI Engineer: agent systems, LLM evaluation and research engineering. Software Engineer at C1X AdTech, Chennai, India." src="assets/header-light.svg" width="100%">
 </picture>
 
-I'm an applied AI engineer at C1X AdTech, where I build real-time voice agents and the tool infrastructure behind them. Most of my open-source work comes back to one question: how do you know an agent actually works? The projects below are my answers.
+I build AI agents, then refuse to believe they work until the numbers say so. The projects below are what that trust issue turned into.
 
 ## Selected work
 
